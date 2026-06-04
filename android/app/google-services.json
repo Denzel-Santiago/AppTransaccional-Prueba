@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "420954463347",
+    "project_id": "apipract-d407f",
+    "storage_bucket": "apipract-d407f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:420954463347:android:7975b4bd8edf229c7d1e06",
+        "android_client_info": {
+          "package_name": "com.denzUp.apptransaccional"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBslWqHgmeNyapIfyCXPSC-n-dny8q6aXs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
